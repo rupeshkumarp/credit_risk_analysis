@@ -1,4 +1,4 @@
-# Lauki Finance: Credit Risk Analysis
+# Credit Risk Analysis
 
 An end-to-end machine learning project that predicts the **probability of loan default** for a customer, converts it into a **credit score (300-900)** with a rating (Poor / Average / Good / Excellent), and serves it through an interactive **Streamlit** web app.
 
@@ -170,54 +170,6 @@ credit_score = 300 + (1 - default_probability) x 600
 | 500 - 649 | Average |
 | 650 - 749 | Good |
 | 750 - 900 | Excellent |
-
----
-
-## Requirements
-
-**Python:** 3.10 or higher (developed on 3.13)
-
-**For running the Streamlit app**
-
-| Library | Purpose |
-|---|---|
-| `streamlit` | Web UI |
-| `scikit-learn` | Logistic Regression, MinMaxScaler, metrics |
-| `pandas` | Data handling |
-| `numpy` | Numerical computation |
-| `joblib` | Loading the saved model |
-
-**Additionally, for running the notebook**
-
-| Library | Purpose |
-|---|---|
-| `xgboost` | XGBoost model |
-| `imbalanced-learn` | Under-sampling, SMOTETomek, resampling pipeline |
-| `optuna` | Hyperparameter optimization |
-| `statsmodels` | VIF (variance inflation factor) |
-| `scipy` | Distributions for randomized search |
-| `matplotlib`, `seaborn` | Visualization |
-| `jupyter` / `ipykernel` | Running the notebook |
-
-**`requirements.txt`**
-
-```
-streamlit
-scikit-learn
-pandas
-numpy
-joblib
-xgboost
-imbalanced-learn
-optuna
-statsmodels
-scipy
-matplotlib
-seaborn
-jupyter
-```
-
-> **Important:** the app must use the **same scikit-learn version** that was used to train and save `model_data.joblib`. Check with `pip show scikit-learn` and pin it (for example `scikit-learn==1.x.x`) once the project works.
 
 ---
 
