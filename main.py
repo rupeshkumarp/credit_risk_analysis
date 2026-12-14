@@ -1,7 +1,7 @@
 import streamlit as st
 from prediction_helper import predict  
 
-st.title("Lauki Finance: credit risk analysis")
+st.title("Credit risk analysis: ")
 
 row1=st.columns(3)
 row2=st.columns(3)
